@@ -1,0 +1,13 @@
+{
+  "name": "graphics-project",
+  "version": "1.0.0",
+  "description": "3D Graphics Modeler and Viewer in TypeScript",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.3"
+  }
+}
