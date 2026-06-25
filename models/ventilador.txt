@@ -1,0 +1,36 @@
+--- VÉRTICES (COORDENADAS 3D) ---
+Vértice 01 [Grupo: base    ] -> Original: (-0.50, -1.50, -0.50) | Actual: (-0.50, -1.50, -0.50)
+Vértice 02 [Grupo: base    ] -> Original: (0.50, -1.50, -0.50) | Actual: (0.50, -1.50, -0.50)
+Vértice 03 [Grupo: base    ] -> Original: (0.50, -1.50, 0.50) | Actual: (0.50, -1.50, 0.50)
+Vértice 04 [Grupo: base    ] -> Original: (-0.50, -1.50, 0.50) | Actual: (-0.50, -1.50, 0.50)
+Vértice 05 [Grupo: base    ] -> Original: (-0.25, 1.20, -0.25) | Actual: (-0.25, 1.20, -0.25)
+Vértice 06 [Grupo: base    ] -> Original: (0.25, 1.20, -0.25) | Actual: (0.25, 1.20, -0.25)
+Vértice 07 [Grupo: base    ] -> Original: (0.25, 1.20, 0.25) | Actual: (0.25, 1.20, 0.25)
+Vértice 08 [Grupo: base    ] -> Original: (-0.25, 1.20, 0.25) | Actual: (-0.25, 1.20, 0.25)
+Vértice 09 [Grupo: aspas   ] -> Original: (0.00, 1.20, 0.35) | Actual: (0.00, 1.20, 0.35)
+Vértice 10 [Grupo: aspas   ] -> Original: (0.15, 2.20, 0.35) | Actual: (-0.97, 0.93, 0.35)
+Vértice 11 [Grupo: aspas   ] -> Original: (-0.15, 2.20, 0.35) | Actual: (-0.85, 0.65, 0.35)
+Vértice 12 [Grupo: aspas   ] -> Original: (1.00, 1.35, 0.35) | Actual: (-0.55, 2.05, 0.35)
+Vértice 13 [Grupo: aspas   ] -> Original: (1.00, 1.05, 0.35) | Actual: (-0.27, 2.17, 0.35)
+Vértice 14 [Grupo: aspas   ] -> Original: (-0.15, 0.20, 0.35) | Actual: (0.97, 1.47, 0.35)
+Vértice 15 [Grupo: aspas   ] -> Original: (0.15, 0.20, 0.35) | Actual: (0.85, 1.75, 0.35)
+Vértice 16 [Grupo: aspas   ] -> Original: (-1.00, 1.05, 0.35) | Actual: (0.55, 0.35, 0.35)
+Vértice 17 [Grupo: aspas   ] -> Original: (-1.00, 1.35, 0.35) | Actual: (0.27, 0.23, 0.35)
+
+--- CARAS (POLÍGONOS) ---
+Cara 01 [Grupo: default ] -> Vértices: [1, 2, 3, 4] | Color: base
+Cara 02 [Grupo: default ] -> Vértices: [5, 6, 7, 8] | Color: base
+Cara 03 [Grupo: default ] -> Vértices: [1, 2, 6, 5] | Color: base
+Cara 04 [Grupo: default ] -> Vértices: [2, 3, 7, 6] | Color: base
+Cara 05 [Grupo: default ] -> Vértices: [3, 4, 8, 7] | Color: base
+Cara 06 [Grupo: default ] -> Vértices: [4, 1, 5, 8] | Color: base
+Cara 07 [Grupo: default ] -> Vértices: [9, 10, 11] | Color: aspas
+Cara 08 [Grupo: default ] -> Vértices: [9, 12, 13] | Color: aspas
+Cara 09 [Grupo: default ] -> Vértices: [9, 14, 15] | Color: aspas
+Cara 10 [Grupo: default ] -> Vértices: [9, 16, 17] | Color: aspas
+
+--- ARISTAS (LÍNEAS) ---
+Arista 01 [Grupo: default ] -> Vértice 9 a Vértice 10 | Color: aspas
+Arista 02 [Grupo: default ] -> Vértice 9 a Vértice 12 | Color: aspas
+Arista 03 [Grupo: default ] -> Vértice 9 a Vértice 14 | Color: aspas
+Arista 04 [Grupo: default ] -> Vértice 9 a Vértice 16 | Color: aspas

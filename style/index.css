@@ -1,0 +1,160 @@
+/* Custom CSS for 3D Viewer & Modeler */
+
+:root {
+  --primary-color: #4f46e5;
+  --primary-hover: #4338ca;
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --dark-viewport-bg: #0f172a;
+  --dark-canvas-bg: #020617;
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+/* App Header styling */
+.app-header {
+  height: 70px;
+}
+
+.header-logo {
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+  background: linear-gradient(135deg, var(--primary-color), #818cf8);
+}
+
+/* Card customizations */
+.card {
+  border: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 20px rgba(148, 163, 184, 0.12);
+}
+
+/* Text customizations */
+.xx-small {
+  font-size: 0.72rem;
+}
+
+/* Viewport styling */
+.bg-dark-viewport {
+  background-color: var(--dark-viewport-bg);
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.25);
+  border: 1px solid #1e293b;
+}
+
+.viewport-header {
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+.viewport-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.canvas-container-3d {
+  background-color: var(--dark-viewport-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+#circlechart {
+  background-color: var(--dark-canvas-bg);
+  border: 1px solid #1e293b;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.2s ease;
+  display: block;
+}
+
+#circlechart:hover {
+  border-color: #334155;
+  cursor: grab;
+}
+
+#circlechart:active {
+  cursor: grabbing;
+}
+
+/* Input Range customization */
+.form-range::-webkit-slider-thumb {
+  background: var(--primary-color);
+}
+.form-range::-moz-range-thumb {
+  background: var(--primary-color);
+}
+.form-range::-ms-thumb {
+  background: var(--primary-color);
+}
+
+/* Custom Scrollbar for Coordinates Table */
+#coordsTableContainer::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+#coordsTableContainer::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+#coordsTableContainer::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+#coordsTableContainer::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Table header styling */
+.table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+/* UI button micro-animations */
+.btn {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.btn-outline-danger:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.25);
+}
+
+/* Model stats badge */
+#modelStats {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1 !important;
+}
+
+/* Extra small form control */
+.form-select-sm, .form-control-sm {
+  font-size: 0.85rem;
+}
